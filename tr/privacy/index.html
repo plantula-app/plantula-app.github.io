@@ -79,7 +79,7 @@
       <li><strong>Uygulamanın dili</strong> (İngilizce, Felemenkçe, Almanca ya da Türkçe), bitki adları senin dilinde gelsin diye.</li>
       <li><strong>Rastgele bir kurulum kimliği</strong>: uygulamanın ilk ihtiyaç duyduğunda ürettiği rastgele bir sayı. Adınla, Apple kimliğinle ya da cihazının seri numarasıyla bağlantılı değildir. Yalnızca bu iPhone'da, iOS Anahtar Zinciri'nde saklanır (iCloud'la eşitlenmez) ve uygulamayı silip yeniden yüklediğinde orada kalabilir.</li>
       <li><strong>App Attest verileri</strong>: Apple'ın App Attest hizmetinin iPhone'unda ürettiği bir şifreleme anahtarı ve imzalar. İsteğin gerçek Plantula uygulamasından geldiğini kanıtlar ve hizmeti kötüye kullanıma karşı korur.</li>
-      <li><strong>Plantula Premium'un varsa</strong>: aboneliğinin Apple tarafından imzalanmış kanıtı; sunucu sana Premium günlük limitini verebilsin diye. Bu kanıt işlem numarası, ürün ve bitiş tarihi gibi abonelik bilgilerini içerir. Adını, Apple kimliğini ya da ödeme bilgilerini içermez.</li>
+      <li><strong>Plantula Premium'un varsa</strong>: aboneliğinin Apple tarafından imzalanmış kanıtı; sunucu sana Premium günlük limitini verebilsin diye. Bu kanıt işlem numaralarını, ürünü, tarihleri (örneğin satın alma ve bitiş tarihi), App Store ülkesini, fiyatı ve para birimini, ayrıca Apple'ın eklediği teknik alanları içerir. Adını, Apple kimliğini ya da kart veya başka ödeme bilgilerini içermez. Sunucumuz kanıtı yalnızca aboneliğini doğrulamak için kullanır. İçeriğinden yalnızca işlem numarasını, ürünü, mağaza ortamını ve bitiş tarihini saklar (aşağıdaki tabloya bak); ülkeyi, fiyatı ve para birimini saklamaz.</li>
     </ul>
 
     <h3>Fotoğraf nasıl işlenir?</h3>
@@ -102,15 +102,15 @@
           <tr>
             <td>Günlük sayaç: kurulum kimliği (Premium'da aboneliğin işlem numarası), tarih ve tanıma sayısı</td>
             <td>Günlük limiti uygulamak</td>
-            <td>7 gün sonra otomatik olarak silinir</td>
+            <td>En fazla 8 gün sonra otomatik olarak silinir</td>
           </tr>
           <tr>
-            <td>Cihaz anahtarı: App Attest açık anahtarı, imza sayacı, kurulum kimliği, kayıt tarihi ve son kullanım tarihi</td>
+            <td>Cihaz anahtarı: App Attest açık anahtarı, imza sayacı, kurulum kimliği, anahtarın geliştirme sürümünden mi yoksa App Store sürümünden mi geldiği (ortam), kayıt tarihi ve son kullanım tarihi</td>
             <td>İsteklerin gerçek uygulamadan geldiğini ve tekrar oynatılamayacağını doğrulamak</td>
             <td>6 ay kullanılmazsa otomatik olarak silinir. Bitki tanımayı daha sonra yeniden kullanırsan uygulama otomatik olarak yeni bir anahtar kaydeder.</td>
           </tr>
           <tr>
-            <td>Yalnızca Premium: aboneliğin işlem numarası, ürünü, mağaza ortamı ve bitiş tarihi, imzalı kanıtın özeti (hash) ve aboneliği kullanan kurulum kimlikleri (en fazla 5)</td>
+            <td>Yalnızca Premium: aboneliğin işlem numarası, ürünü, mağaza ortamı ve bitiş tarihi, imzalı kanıtın özeti (hash) ve doğrulandığı zaman, ayrıca aboneliği kullanan kurulum kimlikleri (en fazla 5) ve her birinin aboneliği ilk kullandığı tarih</td>
             <td>Premium'u doğrulamak ve bir aboneliğin çok sayıda cihazla paylaşılmasını önlemek</td>
             <td>Abonelik bittikten 30 gün sonra otomatik olarak silinir</td>
           </tr>
@@ -148,7 +148,7 @@
     <p>Avrupa Ekonomik Alanı'nda, Birleşik Krallık'ta ya da benzer yasaların geçerli olduğu başka bir yerdeysen kişisel verilerine erişme, onları düzeltme ve sildirme, işlemeyi kısıtlama, işlemeye itiraz etme ve veri taşınabilirliği hakların vardır.</p>
     <ul>
       <li>iPhone'undaki veriler tamamen senin kontrolündedir: Onları uygulamada düzenleyebilir ya da silebilir veya uygulamayı silebilirsin.</li>
-      <li>Sunucumuz kim olduğunu bilmez. Günlük sayaçlar 7 gün sonra, cihaz anahtarları 6 ay kullanılmadığında, Premium kayıtları da abonelik bittikten 30 gün sonra silinir. Başka her türlü talep için <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a> adresine yaz; seve seve yardım ederiz.</li>
+      <li>Sunucumuz kim olduğunu bilmez. Günlük sayaçlar en fazla 8 gün sonra, cihaz anahtarları 6 ay kullanılmadığında, Premium kayıtları da abonelik bittikten 30 gün sonra silinir. Başka her türlü talep için <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a> adresine yaz; seve seve yardım ederiz.</li>
     </ul>
     <p>Ayrıca bir veri koruma denetim makamına şikâyette bulunma hakkın vardır. Bizim bulunduğumuz Hollanda'da bu makam <a href="https://autoriteitpersoonsgegevens.nl/">Autoriteit Persoonsgegevens</a>'tir (Hollanda Veri Koruma Kurumu). Yaşadığın ya da çalıştığın AB ülkesindeki denetim makamına da başvurabilirsin.</p>
 

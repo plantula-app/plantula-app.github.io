@@ -79,7 +79,7 @@
       <li><strong>Die Sprache der App</strong> (Englisch, Niederländisch, Deutsch oder Türkisch), damit Pflanzennamen in deiner Sprache zurückkommen.</li>
       <li><strong>Eine zufällige Installations-ID</strong>: eine Zufallszahl, die die App erzeugt, wenn sie zum ersten Mal benötigt wird. Sie ist nicht mit deinem Namen, deiner Apple-ID oder der Seriennummer deines Geräts verknüpft. Sie wird nur auf diesem iPhone im iOS-Schlüsselbund gespeichert (nicht mit iCloud synchronisiert) und kann dort bleiben, wenn du die App löschst und neu installierst.</li>
       <li><strong>App-Attest-Daten</strong>: ein kryptografischer Schlüssel und Signaturen, die Apples App-Attest-Dienst auf deinem iPhone erzeugt. Sie belegen, dass die Anfrage von der echten Plantula-App stammt, und schützen den Dienst vor Missbrauch.</li>
-      <li><strong>Wenn du Plantula Premium hast</strong>: der von Apple signierte Nachweis deines Abonnements, damit der Server dir das tägliche Premium-Limit gewähren kann. Dieser Nachweis enthält Abonnementdaten wie eine Transaktionsnummer, das Produkt und das Ablaufdatum. Er enthält weder deinen Namen noch deine Apple-ID oder Zahlungsdaten.</li>
+      <li><strong>Wenn du Plantula Premium hast</strong>: der von Apple signierte Nachweis deines Abonnements, damit der Server dir das tägliche Premium-Limit gewähren kann. Dieser Nachweis enthält die Transaktionsnummern, das Produkt, Daten (zum Beispiel Kauf- und Ablaufdatum), das App-Store-Land, den Preis und die Währung sowie technische Felder von Apple. Er enthält weder deinen Namen noch deine Apple-ID, Karten- oder andere Zahlungsdaten. Unser Server verwendet den Nachweis nur, um dein Abonnement zu prüfen. Von seinem Inhalt speichert er nur die Transaktionsnummer, das Produkt, die Store-Umgebung und das Ablaufdatum (siehe Tabelle unten); Land, Preis und Währung speichert er nicht.</li>
     </ul>
 
     <h3>Wie das Foto verarbeitet wird</h3>
@@ -102,15 +102,15 @@
           <tr>
             <td>Tageszähler: Installations-ID (oder, mit Premium, die Transaktionsnummer des Abonnements), das Datum und die Anzahl der Erkennungen</td>
             <td>Um das Tageslimit anzuwenden</td>
-            <td>Wird nach 7 Tagen automatisch gelöscht</td>
+            <td>Wird nach höchstens 8 Tagen automatisch gelöscht</td>
           </tr>
           <tr>
-            <td>Geräteschlüssel: der öffentliche App-Attest-Schlüssel, sein Signaturzähler, die Installations-ID, das Registrierungsdatum und das Datum der letzten Nutzung</td>
+            <td>Geräteschlüssel: der öffentliche App-Attest-Schlüssel, sein Signaturzähler, die Installations-ID, ob der Schlüssel aus einer Entwicklerversion oder der App-Store-Version stammt (Umgebung), das Registrierungsdatum und das Datum der letzten Nutzung</td>
             <td>Um zu prüfen, dass Anfragen von der echten App stammen und nicht wiederholt werden können</td>
             <td>Wird nach 6 Monaten ohne Nutzung automatisch gelöscht. Wenn du die Pflanzenerkennung später wieder verwendest, registriert die App automatisch einen neuen Schlüssel.</td>
           </tr>
           <tr>
-            <td>Nur Premium: Transaktionsnummer, Produkt, Store-Umgebung und Ablaufdatum des Abonnements, ein Hash des signierten Nachweises und die Installations-IDs, die das Abonnement nutzen (höchstens 5)</td>
+            <td>Nur Premium: Transaktionsnummer, Produkt, Store-Umgebung und Ablaufdatum des Abonnements, ein Hash des signierten Nachweises und der Zeitpunkt seiner Prüfung sowie die Installations-IDs, die das Abonnement nutzen (höchstens 5), mit dem Datum, an dem jede es zum ersten Mal genutzt hat</td>
             <td>Um Premium zu prüfen und zu verhindern, dass ein Abonnement mit vielen Geräten geteilt wird</td>
             <td>Wird 30 Tage nach Ablauf des Abonnements automatisch gelöscht</td>
           </tr>
@@ -148,7 +148,7 @@
     <p>Wenn du dich im Europäischen Wirtschaftsraum, im Vereinigten Königreich oder an einem anderen Ort mit vergleichbaren Gesetzen befindest, hast du das Recht auf Auskunft, Berichtigung und Löschung deiner personenbezogenen Daten, auf Einschränkung der Verarbeitung, auf Widerspruch gegen die Verarbeitung und auf Datenübertragbarkeit.</p>
     <ul>
       <li>Die Daten auf deinem iPhone hast du vollständig selbst in der Hand: Du kannst sie in der App bearbeiten oder löschen oder die App löschen.</li>
-      <li>Unser Server weiß nicht, wer du bist. Tageszähler verschwinden nach 7 Tagen, Geräteschlüssel nach 6 Monaten ohne Nutzung und Premium-Daten 30 Tage nach Ende des Abonnements. Für alle anderen Anliegen schreib uns an <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a>; wir helfen dir gern.</li>
+      <li>Unser Server weiß nicht, wer du bist. Tageszähler verschwinden nach höchstens 8 Tagen, Geräteschlüssel nach 6 Monaten ohne Nutzung und Premium-Daten 30 Tage nach Ende des Abonnements. Für alle anderen Anliegen schreib uns an <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a>; wir helfen dir gern.</li>
     </ul>
     <p>Du hast außerdem das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren. In den Niederlanden, wo wir ansässig sind, ist das die <a href="https://autoriteitpersoonsgegevens.nl/">Autoriteit Persoonsgegevens</a> (niederländische Datenschutzbehörde). Du kannst dich auch an die Aufsichtsbehörde in dem EU-Land wenden, in dem du wohnst oder arbeitest.</p>
 

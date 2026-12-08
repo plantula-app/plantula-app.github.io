@@ -78,7 +78,7 @@
       <li><strong>The app's language</strong> (English, Dutch, German or Turkish), so that plant names come back in your language.</li>
       <li><strong>A random installation ID</strong>: a random number the app creates the first time it is needed. It is not linked to your name, Apple ID or device serial number. It is kept in the iOS Keychain on this iPhone only (it is not synced to iCloud) and may remain there if you delete and reinstall the app.</li>
       <li><strong>App Attest data</strong>: a cryptographic key and signatures created by Apple's App Attest service on your iPhone. They prove that the request comes from the genuine Plantula app and protect the service against abuse.</li>
-      <li><strong>If you have Plantula Premium</strong>: the Apple-signed record of your subscription, so that the server can give you the Premium daily limit. This record contains subscription details such as a transaction number, the product and the expiry date. It does not contain your name, Apple ID or payment details.</li>
+      <li><strong>If you have Plantula Premium</strong>: the Apple-signed record of your subscription, so that the server can give you the Premium daily limit. This record contains the transaction numbers, the product, dates (such as the purchase and expiry date), the App Store country, the price and the currency, plus technical fields added by Apple. It does not contain your name, Apple ID, or card or other payment details. Our server uses the record only to verify your subscription. Of its contents it stores only the transaction number, the product, the store environment and the expiry date (see the table below); it does not store the country, the price or the currency.</li>
     </ul>
 
     <h3>How the photo is processed</h3>
@@ -101,15 +101,15 @@
           <tr>
             <td>Daily counter: installation ID (or, with Premium, the subscription's transaction number), the date and the number of identifications</td>
             <td>To apply the daily limit</td>
-            <td>Deleted automatically after 7 days</td>
+            <td>Deleted automatically after up to 8 days</td>
           </tr>
           <tr>
-            <td>Device key record: the App Attest public key, its signature counter, the installation ID, the registration date and the date it was last used</td>
+            <td>Device key record: the App Attest public key, its signature counter, the installation ID, whether the key comes from a development build or the App Store version (environment), the registration date and the date it was last used</td>
             <td>To check that requests come from the genuine app and cannot be replayed</td>
             <td>Deleted automatically after 6 months without use. If you use plant identification again later, the app registers a new key automatically.</td>
           </tr>
           <tr>
-            <td>Premium only: the subscription's transaction number, product, store environment and expiry date, a hash of the signed record, and the installation IDs that use the subscription (at most 5)</td>
+            <td>Premium only: the subscription's transaction number, product, store environment and expiry date, a hash of the signed record and the time it was verified, and the installation IDs that use the subscription (at most 5) with the date each one first used it</td>
             <td>To verify Premium and prevent one subscription from being shared with many devices</td>
             <td>Deleted automatically 30 days after the subscription expires</td>
           </tr>
@@ -147,7 +147,7 @@
     <p>If you are in the European Economic Area, the United Kingdom or another place with similar laws, you have the right to access, correct and delete your personal data, to restrict or object to its processing, and to data portability.</p>
     <ul>
       <li>Data on your iPhone is fully under your control: you can edit or delete it in the app, or delete the app.</li>
-      <li>Our server does not know who you are. Daily counters disappear after 7 days, device key records after 6 months without use, and Premium records 30 days after the subscription ends. For any other request, email us at <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a> and we will help you.</li>
+      <li>Our server does not know who you are. Daily counters disappear after up to 8 days, device key records after 6 months without use, and Premium records 30 days after the subscription ends. For any other request, email us at <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a> and we will help you.</li>
     </ul>
     <p>You also have the right to lodge a complaint with a data protection authority. In the Netherlands, where we are based, this is the <a href="https://autoriteitpersoonsgegevens.nl/">Autoriteit Persoonsgegevens</a> (Dutch Data Protection Authority). You can also contact the authority in the EU country where you live or work.</p>
 

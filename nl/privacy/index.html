@@ -79,7 +79,7 @@
       <li><strong>De taal van de app</strong> (Engels, Nederlands, Duits of Turks), zodat plantnamen in jouw taal terugkomen.</li>
       <li><strong>Een willekeurige installatie-ID</strong>: een willekeurig nummer dat de app aanmaakt wanneer het voor het eerst nodig is. Het is niet gekoppeld aan je naam, Apple ID of het serienummer van je apparaat. Het wordt alleen op deze iPhone in de iOS-sleutelhanger bewaard (het wordt niet met iCloud gesynchroniseerd) en kan daar blijven staan als je de app verwijdert en opnieuw installeert.</li>
       <li><strong>App Attest-gegevens</strong>: een cryptografische sleutel en handtekeningen die Apples App Attest-dienst op je iPhone aanmaakt. Ze bewijzen dat het verzoek van de echte Plantula-app komt en beschermen de dienst tegen misbruik.</li>
-      <li><strong>Als je Plantula Premium hebt</strong>: het door Apple ondertekende bewijs van je abonnement, zodat de server je de dagelijkse Premium-limiet kan geven. Dit bewijs bevat abonnementsgegevens zoals een transactienummer, het product en de vervaldatum. Het bevat niet je naam, Apple ID of betaalgegevens.</li>
+      <li><strong>Als je Plantula Premium hebt</strong>: het door Apple ondertekende bewijs van je abonnement, zodat de server je de dagelijkse Premium-limiet kan geven. Dit bewijs bevat de transactienummers, het product, datums (zoals de aankoop- en vervaldatum), het App Store-land, de prijs en de valuta, plus technische velden van Apple. Het bevat niet je naam, Apple ID of kaart- of andere betaalgegevens. Onze server gebruikt het bewijs alleen om je abonnement te controleren. Van de inhoud bewaart hij alleen het transactienummer, het product, de winkelomgeving en de vervaldatum (zie de tabel hieronder); het land, de prijs en de valuta bewaart hij niet.</li>
     </ul>
 
     <h3>Hoe de foto wordt verwerkt</h3>
@@ -102,15 +102,15 @@
           <tr>
             <td>Dagteller: installatie-ID (of, met Premium, het transactienummer van het abonnement), de datum en het aantal herkenningen</td>
             <td>Om de daglimiet toe te passen</td>
-            <td>Wordt na 7 dagen automatisch verwijderd</td>
+            <td>Wordt na maximaal 8 dagen automatisch verwijderd</td>
           </tr>
           <tr>
-            <td>Apparaatsleutel: de openbare App Attest-sleutel, de handtekeningteller, de installatie-ID, de registratiedatum en de datum van laatste gebruik</td>
+            <td>Apparaatsleutel: de openbare App Attest-sleutel, de handtekeningteller, de installatie-ID, of de sleutel van een ontwikkelversie of van de App Store-versie komt (omgeving), de registratiedatum en de datum van laatste gebruik</td>
             <td>Om te controleren dat verzoeken van de echte app komen en niet opnieuw kunnen worden afgespeeld</td>
             <td>Wordt automatisch verwijderd na 6 maanden zonder gebruik. Gebruik je plantherkenning later weer, dan registreert de app automatisch een nieuwe sleutel.</td>
           </tr>
           <tr>
-            <td>Alleen Premium: het transactienummer, het product, de winkelomgeving en de vervaldatum van het abonnement, een hash van het ondertekende bewijs en de installatie-ID's die het abonnement gebruiken (maximaal 5)</td>
+            <td>Alleen Premium: het transactienummer, het product, de winkelomgeving en de vervaldatum van het abonnement, een hash van het ondertekende bewijs en het tijdstip waarop het is gecontroleerd, en de installatie-ID's die het abonnement gebruiken (maximaal 5) met de datum waarop elk ervan het voor het eerst gebruikte</td>
             <td>Om Premium te controleren en te voorkomen dat één abonnement met veel apparaten wordt gedeeld</td>
             <td>Wordt 30 dagen na het verlopen van het abonnement automatisch verwijderd</td>
           </tr>
@@ -148,7 +148,7 @@
     <p>Als je in de Europese Economische Ruimte, het Verenigd Koninkrijk of een andere plaats met vergelijkbare wetgeving bent, heb je het recht op inzage, correctie en verwijdering van je persoonsgegevens, op beperking van en bezwaar tegen de verwerking, en op overdraagbaarheid van gegevens.</p>
     <ul>
       <li>Gegevens op je iPhone heb je volledig zelf in de hand: je kunt ze in de app bewerken of verwijderen, of de app verwijderen.</li>
-      <li>Onze server weet niet wie je bent. Dagtellers verdwijnen na 7 dagen, apparaatsleutels na 6 maanden zonder gebruik en Premium-gegevens 30 dagen nadat het abonnement is afgelopen. Voor andere verzoeken kun je ons mailen op <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a>; we helpen je graag.</li>
+      <li>Onze server weet niet wie je bent. Dagtellers verdwijnen na maximaal 8 dagen, apparaatsleutels na 6 maanden zonder gebruik en Premium-gegevens 30 dagen nadat het abonnement is afgelopen. Voor andere verzoeken kun je ons mailen op <a href="mailto:plantula.app@outlook.com">plantula.app@outlook.com</a>; we helpen je graag.</li>
     </ul>
     <p>Je hebt ook het recht om een klacht in te dienen bij een toezichthouder voor gegevensbescherming. In Nederland, waar wij gevestigd zijn, is dat de <a href="https://autoriteitpersoonsgegevens.nl/">Autoriteit Persoonsgegevens</a>. Je kunt ook contact opnemen met de toezichthouder in het EU-land waar je woont of werkt.</p>
 
